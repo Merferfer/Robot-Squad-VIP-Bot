@@ -1,0 +1,8 @@
+# Ignore all source folders unless explicitly included.
+/*
+
+!.gitignore
+
+# Allow selected ROS 2 packages.
+!rev_motor_bridge/
+!robot_description/
