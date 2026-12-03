@@ -1,11 +1,13 @@
-# Ignore everything in the project root
+# Ignore workspace contents unless explicitly included.
 /*
 
-# Do not ignore the .gitignore file itself
 !.gitignore
+!ros2.repos
+!config/
+!launch/
+!maps/
+!src/
 
-# Allow specific folders (include the trailing slash)
-!robot_description/
-!rev_motor_bridge/
-!destination_manager/
-!misc/
+# Ignore Python-generated files.
+__pycache__/
+*.py[cod]
