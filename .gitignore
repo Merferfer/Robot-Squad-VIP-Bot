@@ -3,6 +3,7 @@
 
 !.gitignore
 !ros2.repos
+!README.md
 !config/
 !launch/
 !maps/
