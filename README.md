@@ -12,29 +12,41 @@ Installation guides will be provided upon final prototyping.
 Here are some commands to bring up mapping + navigation:
 
 mapping bringup command:
+
 ros2 launch ~/ros2_ws/launch/mapping_bringup.launch.py
 
 save completed map:
+
 ros2 run nav2_map_server map_saver_cli \
 -f ~/ros2_ws/maps/indoor_map
+
 ** run this in a new terminal **
 
 nav bringup command:
+
 ros2 launch ~/ros2_ws/launch/navigation_bringup.launch.py map:=$HOME/ros2_ws/maps/indoor_map.yaml robot_radius:=0.30
+
 ** close the first window that pops up, and run the command below this to open the correct window **
 
 rviz2 command:
+
 LIBGL_ALWAYS_SOFTWARE=1 rviz2 -d $(ros2 pkg prefix --share nav2_bringup)/rviz/nav2_default_view.rviz
+
 ** you can remove the part that says "LIBGL_ALWAYS_SOFTWARE=1" thats just for alex's computer to not glitch"
 
 troubleshooting if there is no robot movement:
 check if there are extra tcp ports open:
+
 ss -tnp | grep ':9000'
  
 kill extra ports:
+
 pkill -KILL -x motor_bridge
 
 reset daemons:
+
 ros2 daemon kill
+
 ros2 daemon start
+
 ros2 node list
