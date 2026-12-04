@@ -20,7 +20,7 @@ ros2 run nav2_map_server map_saver_cli \
 ** run this in a new terminal **
 
 nav bringup command:
-ros2 launch ~/ros2_ws/launch/navigation_bringup.launch.py map:=$HOME/ros2_ws/maps/indoor_map.yaml robot_radius:=0.35
+ros2 launch ~/ros2_ws/launch/navigation_bringup.launch.py map:=$HOME/ros2_ws/maps/indoor_map.yaml robot_radius:=0.30
 ** close the first window that pops up, and run the command below this to open the correct window **
 
 rviz2 command:
