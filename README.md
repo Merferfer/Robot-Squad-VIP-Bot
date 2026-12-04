@@ -29,14 +29,12 @@ LIBGL_ALWAYS_SOFTWARE=1 rviz2 -d $(ros2 pkg prefix --share nav2_bringup)/rviz/na
 
 troubleshooting if there is no robot movement:
 check if there are extra tcp ports open:
- ss -tnp | grep ':9000'
+ss -tnp | grep ':9000'
  
 kill extra ports:
 pkill -KILL -x motor_bridge
 
-kill daemons:
+reset daemons:
 ros2 daemon kill
-
-start deaemons:
 ros2 daemon start
 ros2 node list
